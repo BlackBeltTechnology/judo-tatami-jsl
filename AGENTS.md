@@ -145,9 +145,9 @@ mvn clean verify                                     # Full verification (tests 
 ### Build & quality
 - **Maven 3.9.4** with Flatten, Bundle (OSGi), and Build Helper plugins
 - **JUnit 5** (5.5.1) via Maven Surefire 3.5.1
-- **JaCoCo 0.8.12** for code coverage
+- **JaCoCo 0.8.16** for code coverage
 - **SonarQube** integration via sonar-maven-plugin
-- **Lombok 1.18.34** — `@Getter`, `@Builder`, `@Slf4j` used throughout
+- **Lombok 1.18.48** — `@Getter`, `@Builder`, `@Slf4j` used throughout
 - **SLF4J 2.0.16 + Logback 1.5.12** for logging
 
 ## Architecture pointers
