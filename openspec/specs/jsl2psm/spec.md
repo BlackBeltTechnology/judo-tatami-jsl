@@ -78,6 +78,15 @@ The module SHALL support parallel Epsilon execution when `parallel` is `true` (d
 - **WHEN** the transformation is executed
 - **THEN** the Epsilon execution context SHALL be configured for parallel rule evaluation
 
+### Requirement: Deterministic Zeta transformation
+
+The Zeta engine SHALL execute the JSL to PSM rules sequentially, so that the same JSL model always gives the same PSM model.
+
+#### Scenario: Repeated runs of a large model
+- **GIVEN** a JSL model with more source elements than the Zeta parallel threshold
+- **WHEN** it is transformed several times in `ZETA` mode
+- **THEN** every PSM model SHALL contain the same elements in the same order
+
 ### Requirement: Configurable naming conventions
 
 The module SHALL apply configurable prefix/postfix/midfix naming patterns to generated PSM elements.
