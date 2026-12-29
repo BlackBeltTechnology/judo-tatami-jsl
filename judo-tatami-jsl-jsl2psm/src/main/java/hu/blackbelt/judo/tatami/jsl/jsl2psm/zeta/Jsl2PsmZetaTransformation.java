@@ -100,7 +100,7 @@ public class Jsl2PsmZetaTransformation {
         TransformationExecutor executor = TransformationExecutor.builder()
                 .registry(registry)
                 .context(context)
-                .parallel(true)
+                .parallel(false)  // JNG-6512: parallel rules lose links and elements without an error, and are not faster
                 .etlCompatibilityMode(true)
                 .build();
         log.info("Phase 3 - Create executor: {}ms", System.currentTimeMillis() - phaseStart);
