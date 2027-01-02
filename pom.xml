@@ -79,7 +79,7 @@
         <judo-dispatcher-api-version>1.0.3.20261229_164132_1164d333_develop</judo-dispatcher-api-version>
         <judo-operation-utils-version>1.1.3.20270101_180423_d1bd93f7_develop</judo-operation-utils-version>
 
-        <judo-runtime-core-version>2.0.0.20270101_182711_d1153e89_develop</judo-runtime-core-version>
+        <judo-runtime-core-version>2.0.0.20270102_041056_58a0718a_develop</judo-runtime-core-version>
         <judo-tatami-base-version>1.1.6.20270101_181816_8d01e8fe_develop</judo-tatami-base-version>
         <judo-tatami-core-version>1.1.4.20261229_215725_d3d5782a_develop</judo-tatami-core-version>
         <judo-tatami-util-version>1.0.0.20261229_215819_9f11a82d_develop</judo-tatami-util-version>
